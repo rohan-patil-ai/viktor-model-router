@@ -4,6 +4,8 @@ An explainable, offline model router for the Viktor challenge. It learns from
 historical request trajectories, estimates which tier is safest for a new prompt,
 and makes one whole-trajectory decision before execution.
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/rohan-patil-ai/viktor-model-router/blob/main/LICENSE)
+
 ![Initial router UI](docs/router-ui-initial.png)
 
 ![Explainable routing result](docs/router-ui.png)
@@ -72,6 +74,6 @@ Python 3.10+, standard library only (matplotlib optional for the PNG).
 
 ## Rules that matter
 
-- **License:** challenge use only — no redistribution of the dataset. Full terms ship with the download.
+- **License:** the code is MIT (see [LICENSE](LICENSE)); the challenge dataset is challenge use only — no redistribution, full terms ship with the download.
 - No GPU or API keys needed. Judge-model rescoring is allowed (credits announced at kickoff).
 - All reported costs are estimated input-token costs. Output tokens are unavailable in the export.
